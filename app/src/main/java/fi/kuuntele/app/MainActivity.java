@@ -26,7 +26,7 @@ import java.util.ArrayList;
 import java.util.Locale;
 
 /**
- * Shows the Kuuntele web page from assets and gives it two Android services
+ * Shows the OpiOpi web page from assets and gives it two Android services
  * that Android WebView lacks:
  *   window.AndroidTTS  Finnish text-to-speech
  *   window.AndroidSTT  Finnish speech recognition (for Speak mode)

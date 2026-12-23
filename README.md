@@ -2,7 +2,7 @@
 
 <img src="docs/banner.svg" width="100%" alt="OpiOpi: learn Finnish from A1 to B2, in English or Vietnamese, offline and without an account">
 
-<a href="https://github.com/khangkhangkhan-g/kuuntele-android/actions/workflows/build-apk.yml"><img src="docs/download.svg" width="260" alt="Download the APK, Android 8.0 or newer"></a>
+<a href="https://github.com/khangkhangkhan-g/OpiOpi/actions/workflows/build-apk.yml"><img src="docs/download.svg" width="260" alt="Download the APK, Android 8.0 or newer"></a>
 
 <img src="docs/showcase.svg" width="100%" alt="App screens: the lesson path, a teaching card, a wrong answer with its rule, flashcards and progress">
 
@@ -14,8 +14,8 @@
 
 ## Install
 
-1. Open the latest **Build APK** run in [Actions](https://github.com/khangkhangkhan-g/kuuntele-android/actions/workflows/build-apk.yml) and download **Kuuntele-apk**.
-2. Unzip it and open `app-debug.apk` on your phone.
+1. Open the latest **Build APK** run in [Actions](https://github.com/khangkhangkhan-g/OpiOpi/actions/workflows/build-apk.yml) and download **OpiOpi-apk**.
+2. Unzip it and open `OpiOpi.apk` on your phone. New versions install over the old one and keep your progress.
 
 Progress stays on your phone. To move to a new phone, use **Settings → Data → Backup**.
 
